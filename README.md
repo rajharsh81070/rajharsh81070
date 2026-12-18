@@ -1,4 +1,4 @@
-# Harsh Vardhan Raj
+# Harsh Raj
 
 Co-founder & CTO of **[Agentrail](https://www.agentrail.co/)**, the platform for products used by AI agents.
 
